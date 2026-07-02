@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Travel Explorer | Best Travel Packages in India - Goa, Kashmir, Kerala & More</title>
+
+<meta name="description" content="Best Travel Packages in India">
+
+<meta name="keywords" content="Travel, Goa, Kashmir, Puri, Kedarnath, Tourism">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="canonical" href="https://yourusername.github.io/travel-explorer-web-site/index.html">
+    
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Travel Explorer",
+      "url": "https://yourusername.github.io/travel-explorer-web-site/",
+      "logo": "https://yourusername.github.io/travel-explorer-web-site/images/logo.png",
+      "description": "Travel Explorer offers affordable travel packages across India including Goa, Kashmir, Kerala, Kedarnath, Jaipur, Puri, Manali and more.",
+      "telephone": "+91-9876543210",
+      "email": "support@travelexplorer.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "India"
+      }
+    }
+    </script>
+
+
+</head>
+<body>
+
+    <nav>
+    <h2>Travel Explorer</h2>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+    ☰
+</div>
+
+<div id="navLinks" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h1>Best Travel Packages in India - Explore Goa, Kerala, Kashmir & More</h1>
+    <p>Book your dream vacation at the best price.</p>
+<button onclick="window.location.href='packages.html'">
+    Book Now
+</button>
+</section>
+    
+
+
+
+
+<!-- ADD THE NEW CODE HERE -->
+
+<section id="packages">
+    <h2>Popular Destinations</h2>
+
+    
+
+   <div class="card">
+    <img src="images/goa.jpg" alt="Goa">
+    <h3>Goa</h3>
+    <p>Beautiful beaches and nightlife.</p>
+    <button onclick="showPackage('Goa','₹12,999','3 Days / 2 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/kerala.jpg" alt="Kerala">
+    <h3>Kerala</h3>
+    <p>Backwaters, houseboats and greenery.</p>
+    <button onclick="showPackage('Kerala','₹15,999','4 Days / 3 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/kashmir.jpg" alt="Kashmir">
+    <h3>Kashmir</h3>
+    <p>Snow-covered mountains and lakes.</p>
+    <button onclick="showPackage('Kashmir','₹24,999','6 Days / 5 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/puri.jpg" alt="Jagannath Puri">
+    <h3>Jagannath Puri</h3>
+    <p>Famous temple and beautiful sea beach.</p>
+    <button onclick="showPackage('Jagannath Puri','₹9,999','2 Days / 1 Night')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/kedarnath.jpg" alt="Kedarnath">
+    <h3>Kedarnath</h3>
+    <p>Holy temple surrounded by the Himalayas.</p>
+    <button onclick="showPackage('Kedarnath','₹18,999','5 Days / 4 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/Manali.jpg" alt="Manali">
+    <h3>Manali</h3>
+    <p>Snowy mountains and adventure activities.</p>
+    <button onclick="showPackage('Manali','₹17,999','4 Days / 3 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/jaipur.jpg" alt="Jaipur">
+    <h3>Jaipur</h3>
+    <p>The Pink City with royal palaces and forts.</p>
+    <button onclick="showPackage('Jaipur','₹13,999','3 Days / 2 Nights')">
+        View Package
+    </button>
+</div>
+
+<div class="card">
+    <img src="images/tajmahal.jpg" alt="Taj Mahal">
+    <h3>Taj Mahal</h3>
+    <p>Experience India's world-famous monument of love.</p>
+    <button onclick="showPackage('Taj Mahal','₹11,999','2 Days / 1 Night')">
+        View Package
+    </button>
+</div>
+
+</section>
+
+<!-- Paste the modal code here -->
+<div id="packageModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closePackageModal()">&times;</span>
+
+        <h2 id="packageTitle"></h2>
+
+        <p><strong>Price:</strong> <span id="packagePriceView"></span>
+
+        <p><strong>Duration:</strong> <span id="packageDays"></span></p>
+
+        <p><strong>Hotel:</strong> 4★ Deluxe Hotel</p>
+
+        <p><strong>Meals:</strong> Breakfast + Dinner</p>
+
+        <p><strong>Transport:</strong> Pickup & Drop Included</p>
+
+        <button onclick="closePackageModal()">Close</button>
+    </div>
+</div>
+<!-- Existing Booking Popup -->
+<div id="bookingModal" class="modal">
+    ...
+</div>
+
+<!-- Paste this new code here -->
+<div id="packageModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closePackageModal()">&times;</span>
+
+        <h2 id="packageTitle"></h2>
+
+        <p><strong>💰 Price:</strong> <span id="packagePriceView"></span></p>
+
+        <p><strong>📅 Duration:</strong> <span id="packageDays"></span></p>
+
+        <p><strong>🏨 Hotel:</strong> 4★ Deluxe Hotel</p>
+
+        <p><strong>🍽 Meals:</strong> Breakfast + Dinner</p>
+
+        <p><strong>🚗 Transport:</strong> Pickup & Drop Included</p>
+
+        <button onclick="closePackageModal()">Close</button>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+
+
+<footer>
+    <p>© 2026 Travel Explorer | All Rights Reserved</p>
+    <p>📞 +91 98765 43210 | 📧 support@travelexplorer.com</p>
+</footer>
+<a href="https://wa.me/919876543210" class="whatsapp-chat" target="_blank" title="Chat on WhatsApp">
+    💬
+</a>
+</body>
+</html>
